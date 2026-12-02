@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_ApplicationManagement_ConfiguringApplicationQuestions_caq-05-help-text-editor_boxed.png",
+ "sha256": "69a2a757e4f71206ffc13ace1028ba338af24cd5af4e91bc16cccc896e62f3b0",
+ "shot": "caq-05-help-text-editor",
+ "shots": [
+  "caq-05-help-text-editor"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-01T09:02:55.544Z",
+  "shot": "caq-05-help-text-editor",
+  "file": "SM_ApplicationManagement_ConfiguringApplicationQuestions_caq-05-help-text-editor_boxed.png",
+  "sha256": "69a2a757e4f71206ffc13ace1028ba338af24cd5af4e91bc16cccc896e62f3b0",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "worker-B-2026-12-01",
+  "notes": "blind batches out/_workerB/blind1 blind2; canary caught by all roles",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "nUaFeab6FZ2bCgmTkV3gPKyxMqlAY2R4v2C2oGI5l/xaWVc9kpa6f9sHpfTvBxGX0lxE6CxcpHyp9Us0BpXQDQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-01T10:02:13.687Z",
+ "sig": "nNWglFcd/WMwTy+u7UifA/OrVCcYigM0axmcrjAM8YNiAB9ZPb7xgyX+vA+DRSCa5u/9Qagu3XwkBECjHtY5Cg=="
+}

@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Donor_Profile_MergingDuplicateDonorRecords_dm-02-pick-donors_boxed.png",
+ "sha256": "f4b8853061c9fe38a75d752e3367eda89520e7969a5ee12e9dc5cd5438a221a5",
+ "shot": "dm-02-pick-donors",
+ "shots": [
+  "dm-02-pick-donors"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-01T09:16:31.632Z",
+  "shot": "dm-02-pick-donors",
+  "file": "SM_Donor_Profile_MergingDuplicateDonorRecords_dm-02-pick-donors_boxed.png",
+  "sha256": "f4b8853061c9fe38a75d752e3367eda89520e7969a5ee12e9dc5cd5438a221a5",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "worker-C",
+  "notes": "SOLO-QA-1 batch=workerC-dm-20261201 audited=dm-05-confirm-popup",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "2YMFTr+5WYSBeaWe0ZOh7mQdSQ5O+SRf0MTLve5eSE0vCxSjxXt+g0t9TpNAAQhOXIdxRNhEwoSrlfUFwkuEBA=="
+ },
+ "frozen": false,
+ "at": "2026-12-01T09:37:23.480Z",
+ "sig": "V0DCvmB0cOMt8qU5cgl+F22ucSMpcVaEoqVMXip+xQvrJxxKxcSOVqI3Kn4KZ6mcWO9CJbSkT5T90QQpxC3BAA=="
+}

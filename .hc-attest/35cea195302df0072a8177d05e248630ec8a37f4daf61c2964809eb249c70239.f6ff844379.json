@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Donor_Profile_MergingDuplicateDonorRecords_dm-05-confirm-popup_boxed.png",
+ "sha256": "35cea195302df0072a8177d05e248630ec8a37f4daf61c2964809eb249c70239",
+ "shot": "dm-05-confirm-popup",
+ "shots": [
+  "dm-05-confirm-popup"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-01T09:16:31.478Z",
+  "shot": "dm-05-confirm-popup",
+  "file": "SM_Donor_Profile_MergingDuplicateDonorRecords_dm-05-confirm-popup_boxed.png",
+  "sha256": "35cea195302df0072a8177d05e248630ec8a37f4daf61c2964809eb249c70239",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "worker-C",
+  "notes": "SOLO-QA-1 audit-sample batch=workerC-dm-20261201 (full six-role panel verdict)",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "GTT13tMpQV0/ImGBCgKxrNVdobogiTNHTvwCQqjRLcY9ECmNjMxwzOKmlTbvpvBnfHA/gZaGkOSKRW+0i8wiDw=="
+ },
+ "frozen": false,
+ "at": "2026-12-01T09:37:27.519Z",
+ "sig": "US1CmcEmOHfOwpH9kpvxEQ0IYreUsd5eTkRarDrS7nBzqdIoR+kv1GPV2gXNHCKfYOXZr1PtJq3coXGlUMrMCw=="
+}

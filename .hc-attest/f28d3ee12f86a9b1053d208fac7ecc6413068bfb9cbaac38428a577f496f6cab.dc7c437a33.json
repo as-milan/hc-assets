@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-15-copy-dialog-groups_boxed.png",
+ "sha256": "f28d3ee12f86a9b1053d208fac7ecc6413068bfb9cbaac38428a577f496f6cab",
+ "shot": "sc-15-copy-dialog-groups",
+ "shots": [
+  "sc-15-copy-dialog-groups"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-01T09:02:56.235Z",
+  "shot": "sc-15-copy-dialog-groups",
+  "file": "SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-15-copy-dialog-groups_boxed.png",
+  "sha256": "f28d3ee12f86a9b1053d208fac7ecc6413068bfb9cbaac38428a577f496f6cab",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "worker-B-2026-12-01",
+  "notes": "blind batches out/_workerB/blind1 blind2; canary caught by all roles",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "jHn/X3pqj5ufGCxIxsAbLCyi3RqARyw26TZ/78aGGxNdnOL3cBSarsa78gcX4qM1HbZqkxyMmyxkt3mZYRwRAA=="
+ },
+ "frozen": false,
+ "at": "2026-12-01T10:02:14.744Z",
+ "sig": "gK6XV3QM7VPaCZ3UKBPI2In/eANWjPFK2K0ttghqGCS6oJ0nnt+ou3gvF6xaRu9u47dmHXfJNiOPRSg3WUq+Ag=="
+}
