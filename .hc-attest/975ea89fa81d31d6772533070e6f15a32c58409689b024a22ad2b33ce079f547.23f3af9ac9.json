@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_ExternalRequests_ExternalRequests_er-06-require-response-v2_boxed.png",
+ "sha256": "975ea89fa81d31d6772533070e6f15a32c58409689b024a22ad2b33ce079f547",
+ "shot": "er-06-require-response-v2",
+ "shots": [
+  "er-06-require-response-v2"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-01T11:27:16.662Z",
+  "shot": "er-06-require-response-v2",
+  "file": "SM_ExternalRequests_ExternalRequests_er-06-require-response-v2_boxed.png",
+  "sha256": "975ea89fa81d31d6772533070e6f15a32c58409689b024a22ad2b33ce079f547",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "worker-C",
+  "notes": "six-role panel batch erpanel (canary failed by all roles)",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "qyQxxI4EGlibYoSl0jDxQbrX4e1Zw6GH44ejXMDwTul7ynXh4rTsMjkWMk59fr3yj2WGfDa9KEQTaGassaIQAA=="
+ },
+ "frozen": false,
+ "at": "2026-12-04T19:34:04.626Z",
+ "sig": "HRt/B+Ipe7bNPMz0dG15Dw1EF0K0xPiK9av6Eii+uu+dCmtT5AvmQ/ekQoCKelXR5QkP4Tli09sdvr16+hngAw=="
+}
