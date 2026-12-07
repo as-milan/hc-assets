@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_ApplicationManagement_ConfiguringApplicationQuestions_caq-06-student-help-text_boxed.png",
+ "sha256": "02e862baeeb354cf98c044e18f2d789cb5dd6bc97fe9ab5046e4a60e56b1599c",
+ "shot": "caq-06-student-help-text",
+ "shots": [
+  "caq-06-student-help-text"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-07T10:25:52.209Z",
+  "shot": "caq-06-student-help-text",
+  "file": "SM_ApplicationManagement_ConfiguringApplicationQuestions_caq-06-student-help-text_boxed.png",
+  "sha256": "02e862baeeb354cf98c044e18f2d789cb5dd6bc97fe9ab5046e4a60e56b1599c",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-caq06-requa",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "rHzBQkpste5f/RmfRiHIokASXc3MseTQaPbb00Wc6xXeY+fiQ5rH4DLH1gmoWiFMFffUMf6LL5KukcTX6S92Aw=="
+ },
+ "frozen": false,
+ "at": "2026-12-07T10:27:05.428Z",
+ "sig": "hIK0/oFJ1uQnJIxA+1jAdfJC+LuPYlhU3ywn5HanMeMbmfvAk7W2kiavC/RaKYyBbgpUwLcwau6dbdnT8GXHDg=="
+}
