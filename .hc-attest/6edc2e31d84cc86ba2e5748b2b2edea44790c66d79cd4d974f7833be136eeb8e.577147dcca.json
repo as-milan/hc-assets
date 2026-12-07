@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_Donor_Management_Donor_Account_RelationshipTagging_rt-04-edit-remove-controls_boxed.png",
+ "sha256": "6edc2e31d84cc86ba2e5748b2b2edea44790c66d79cd4d974f7833be136eeb8e",
+ "shot": "rt-04-edit-remove-controls",
+ "shots": [
+  "rt-04-edit-remove-controls"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-07T09:20:20.011Z",
+  "shot": "rt-04-edit-remove-controls",
+  "file": "Donor_Management_Donor_Account_RelationshipTagging_rt-04-edit-remove-controls_boxed.png",
+  "sha256": "6edc2e31d84cc86ba2e5748b2b2edea44790c66d79cd4d974f7833be136eeb8e",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1207-run3",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "qDRqROlooH2Y5y1D2EVk+O/dZPLtA9Vbs7Vto9OyNys2VgRr0x3xAoRzrK20snRlUBOQrRB7X48dA2zdRVOxDg=="
+ },
+ "frozen": false,
+ "at": "2026-12-07T10:06:53.501Z",
+ "sig": "hgwOnTAvEMvN5gBgluo3y741Kqnoy/7lKxpS+WVBPTDTFaLctzoyC/zxbtQn/pX1M3NxZgm8ncw9nVIL7QPmDw=="
+}

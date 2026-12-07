@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_Donor_Management_Donor_Account_SoftCredits_sc-01-gift-soft-credits-tab_boxed.png",
+ "sha256": "4350f711953d3bceed05441f52b71c0f0ee0e9fa329162832d80da647366d46b",
+ "shot": "sc-01-gift-soft-credits-tab",
+ "shots": [
+  "sc-01-gift-soft-credits-tab"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-07T09:17:24.743Z",
+  "shot": "sc-01-gift-soft-credits-tab",
+  "file": "Donor_Management_Donor_Account_SoftCredits_sc-01-gift-soft-credits-tab_boxed.png",
+  "sha256": "4350f711953d3bceed05441f52b71c0f0ee0e9fa329162832d80da647366d46b",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1207-run-2",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "xJiMf1ZhKTPFe4tV3n+Ut8sjd7GvVRqZQKE+EVICZaaHGNYUQusUhh/ewnoKaQjApj+CYRs56fL/LwYgKbnuDQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-07T10:07:01.035Z",
+ "sig": "nH4EZZOwGQo0hQ0hXDXpo5WeFFwoCfJuAX3+3YMNwm1TfHQcEFuOYesGhYGe1Y6UfLVpIu/rMGAkjCyY6EC4BQ=="
+}

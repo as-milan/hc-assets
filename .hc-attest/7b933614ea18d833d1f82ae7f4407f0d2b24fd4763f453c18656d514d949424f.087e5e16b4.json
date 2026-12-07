@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_Donor_Management_Donor_Account_RelationshipTagging_rt-03-added-from-other-profile.png",
+ "sha256": "7b933614ea18d833d1f82ae7f4407f0d2b24fd4763f453c18656d514d949424f",
+ "shot": "rt-03-added-from-other-profile",
+ "shots": [
+  "rt-03-added-from-other-profile"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-07T09:20:19.529Z",
+  "shot": "rt-03-added-from-other-profile",
+  "file": "Donor_Management_Donor_Account_RelationshipTagging_rt-03-added-from-other-profile.png",
+  "sha256": "7b933614ea18d833d1f82ae7f4407f0d2b24fd4763f453c18656d514d949424f",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1207-run3",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "af9aCjRu3vO7bE+STy8JU3yQit4MKUUMQhymKI4kM/dCN6X9MlRsLZrF1q9Vf0ZCSj0NiWcTjH/OCADgtUe/DQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-07T10:06:53.265Z",
+ "sig": "iBv85bjSDln3C8dSX9cUp+STXb+irpGCxFPDT38pvhf5gWHiQqGAztYqxFWSOYH5D54e7eRYVZSIvcId9ajpCg=="
+}

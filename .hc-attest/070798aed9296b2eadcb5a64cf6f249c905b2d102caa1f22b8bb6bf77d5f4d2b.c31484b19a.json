@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_Donor_Management_Donor_Account_RelationshipTagging_rt-01-relationships-card_boxed.png",
+ "sha256": "070798aed9296b2eadcb5a64cf6f249c905b2d102caa1f22b8bb6bf77d5f4d2b",
+ "shot": "rt-01-relationships-card",
+ "shots": [
+  "rt-01-relationships-card"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-07T09:21:55.678Z",
+  "shot": "rt-01-relationships-card",
+  "file": "Donor_Management_Donor_Account_RelationshipTagging_rt-01-relationships-card_boxed.png",
+  "sha256": "070798aed9296b2eadcb5a64cf6f249c905b2d102caa1f22b8bb6bf77d5f4d2b",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1207-run3",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "30t3DZmn5lnRuHEyiEPv4N0DiG387S19Y31Mhx+wx9hBPjVde+52i3NutJKYNHACkgh/Bjn52ajnfv2KnS8nDg=="
+ },
+ "frozen": false,
+ "at": "2026-12-07T10:06:52.628Z",
+ "sig": "e+8Xqbye7ukuUhKXDvZQy5f9VW+HiLEXstvi1pYS0qH5r9mYnbaWY6lixffNMV/z1OShe7yp6qaSH82AkeOZBQ=="
+}

@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_Donor_Management_Donor_Profile_StageSettings_st-01-settings-donor-profiles-stage-settings_boxed.png",
+ "sha256": "b335cb1df39ae0d4d992a461fed7b8604dd9bdc6913eb62f5f40ba70530ae4e1",
+ "shot": "st-01-settings-donor-profiles-stage-settings",
+ "shots": [
+  "st-01-settings-donor-profiles-stage-settings"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-07T07:55:38.176Z",
+  "shot": "st-01-settings-donor-profiles-stage-settings",
+  "file": "Donor_Management_Donor_Profile_StageSettings_st-01-settings-donor-profiles-stage-settings_boxed.png",
+  "sha256": "b335cb1df39ae0d4d992a461fed7b8604dd9bdc6913eb62f5f40ba70530ae4e1",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1207-run1 six-role (annotation re-run after 2026-12-07 ruling)",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "rL9pQiGX45u4DDOJxVZVATb7V/xqSbHsIOIPph+xUc84OYtidqga4XffMc7fiLLDR5+gjiFO/BdQUH3hE85SBw=="
+ },
+ "frozen": false,
+ "at": "2026-12-07T10:07:10.121Z",
+ "sig": "hzoDPzPT8mtmWnS3KPj2PDZXVRqrFAJ3FzJL2OY4zT52nl+z4U2nPAL7GyjA1y6DwmecPo/qWD3aUQhAqk6hCw=="
+}
