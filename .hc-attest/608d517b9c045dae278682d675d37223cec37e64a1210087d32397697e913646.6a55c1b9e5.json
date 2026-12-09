@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_ExternalRequests_ExternalRequests_er-01-workflow-diagram-v2.png",
+ "sha256": "608d517b9c045dae278682d675d37223cec37e64a1210087d32397697e913646",
+ "shot": "er-01-workflow-diagram-v2",
+ "shots": [
+  "er-01-workflow-diagram-v2"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-07T17:04:48.782Z",
+  "shot": "er-01-workflow-diagram-v2",
+  "file": "SM_ExternalRequests_ExternalRequests_er-01-workflow-diagram-v2.png",
+  "sha256": "608d517b9c045dae278682d675d37223cec37e64a1210087d32397697e913646",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-er706",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "64dHlIYP/IlKzP3vC4IHaeRnj5FTcqaGLb0yt1vF9xAzQxF3mC9aPgmf3KtzU0BKlZbJEsMkC8Kz+KUPV4R4AA=="
+ },
+ "frozen": false,
+ "at": "2026-12-07T17:05:23.972Z",
+ "sig": "fRZWSx1lp1J/f+wck+Lc//QOm4dLFWuMkhywOJIeZ20fKMkxilbe+k8KkLE3OJPqV+x+byvqg6mJ+hHksE1ICA=="
+}

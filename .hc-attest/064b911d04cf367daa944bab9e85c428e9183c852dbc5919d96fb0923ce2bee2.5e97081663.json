@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Emails_EmailsDetailedGuide_emails-06-settings_boxed.png",
+ "sha256": "064b911d04cf367daa944bab9e85c428e9183c852dbc5919d96fb0923ce2bee2",
+ "shot": "emails-06-settings",
+ "shots": [
+  "emails-06-settings"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-07T14:46:10.211Z",
+  "shot": "emails-06-settings",
+  "file": "SM_Emails_EmailsDetailedGuide_emails-06-settings_boxed.png",
+  "sha256": "064b911d04cf367daa944bab9e85c428e9183c852dbc5919d96fb0923ce2bee2",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1207 emails fix",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "i2rb9sHrKlhSNxm/O/WtjapdBVQnCGqAd2tlKRbcjRHc3eVAhn3TrQzfiq2PN+BHkirwJfVl+oULXZrhccq3CA=="
+ },
+ "frozen": false,
+ "at": "2026-12-07T14:46:29.804Z",
+ "sig": "RDqf0+L+5neNrXKbbOlfQX/trL05cGfBH39QKeNgFLDbL5GgsCeb+S8mekYACbj0isKB6dMl9P60QMDOpxjNDg=="
+}

@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Funds_Funds_funds-01-v3-funds-list_boxed.png",
+ "sha256": "b87d5a2490007fd891d5324a7a2cfad7e7779586c5cb64e268eea03e2666747d",
+ "shot": "funds-01-v3-funds-list",
+ "shots": [
+  "funds-01-v3-funds-list"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-07T15:45:53.404Z",
+  "shot": "funds-01-v3-funds-list",
+  "file": "SM_Funds_Funds_funds-01-v3-funds-list_boxed.png",
+  "sha256": "b87d5a2490007fd891d5324a7a2cfad7e7779586c5cb64e268eea03e2666747d",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc785 subagent",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "HI9YRdLCLLsOc2+2hxtNfB5qQTIJMB7Dh4Of07DVBMfe8VeoxGebKu+ZPuQfOLGCq2BxEUoj5Nn3p+ESt8i/Dg=="
+ },
+ "frozen": false,
+ "at": "2026-12-07T15:46:19.003Z",
+ "sig": "egEQl1J4FkKH70W6ZCraLxB+ExrIBZpKC2UY67jM+zGRNo9mHGdkDo0eq0AJQNSosKHVxrJDUpOifQ/5giu4BA=="
+}
