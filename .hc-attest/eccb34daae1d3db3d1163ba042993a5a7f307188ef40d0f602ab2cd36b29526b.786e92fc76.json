@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-05-v2-auto-scoring-card_boxed.png",
+ "sha256": "eccb34daae1d3db3d1163ba042993a5a7f307188ef40d0f602ab2cd36b29526b",
+ "shot": "sc-05-v2-auto-scoring-card",
+ "shots": [
+  "sc-05-v2-auto-scoring-card"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-09T19:17:39.371Z",
+  "shot": "sc-05-v2-auto-scoring-card",
+  "file": "SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-05-v2-auto-scoring-card_boxed.png",
+  "sha256": "eccb34daae1d3db3d1163ba042993a5a7f307188ef40d0f602ab2cd36b29526b",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1209",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "U1k+9V9B3IbJf1akNlxuizZVNsX+Q1FUbFpMWNqGXcw1DU7YuT7WUOFFknaP4j3Bt2Bhf8h19147rxQ/Pf/hCA=="
+ },
+ "frozen": false,
+ "at": "2026-12-09T19:18:40.151Z",
+ "sig": "4ok92NarQog7UM9yHK/Dw72xPFMJbdadMIjUQtiYbUN4BQfdGICdBmShWnHySqKsiSLVFarVz2QMAYlmOqBXDQ=="
+}

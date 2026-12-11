@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-04-v3-expand-delete_boxed.png",
+ "sha256": "7eb8d5a9c5fdf388d7fba988295fe42ef7ae7fe959bf63c569990f4e004390dc",
+ "shot": "sc-04-v3-expand-delete",
+ "shots": [
+  "sc-04-v3-expand-delete"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-09T21:44:48.095Z",
+  "shot": "sc-04-v3-expand-delete",
+  "file": "SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-04-v3-expand-delete_boxed.png",
+  "sha256": "7eb8d5a9c5fdf388d7fba988295fe42ef7ae7fe959bf63c569990f4e004390dc",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1209",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "01p8aPu3HIZjAxCgMZ0c25ft3xTPdpApKMQAq+rSnoIKTKTLRLtmmxaduvOGn5unyI4cPI0O2R+p5bKAHqpCBQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-09T21:46:07.657Z",
+ "sig": "p8jwebOfR2iZQS3VEApqThvwcPoYStk7H0awwWg+sCZ92PmdNjbfRY9bgiMGv65StwpYC13FNcbOK/BtX6qzAg=="
+}

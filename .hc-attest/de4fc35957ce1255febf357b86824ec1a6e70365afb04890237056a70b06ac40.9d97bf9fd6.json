@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_ApplicationManagement_ConfiguringApplicationQuestions_caq-03-v2-new-question-box-save_boxed.png",
+ "sha256": "de4fc35957ce1255febf357b86824ec1a6e70365afb04890237056a70b06ac40",
+ "shot": "caq-03-v2-new-question-box-save",
+ "shots": [
+  "caq-03-v2-new-question-box-save"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-09T19:02:20.385Z",
+  "shot": "caq-03-v2-new-question-box-save",
+  "file": "SM_ApplicationManagement_ConfiguringApplicationQuestions_caq-03-v2-new-question-box-save_boxed.png",
+  "sha256": "de4fc35957ce1255febf357b86824ec1a6e70365afb04890237056a70b06ac40",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1209-lane",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "1+epDekc1d9rNLggF0dOCTgMWtk6ohC0ZdFXzOojLdCbmYAKllefb4TnJqf9pcIKKYDW8qI58jARbahDYBh4Aw=="
+ },
+ "frozen": false,
+ "at": "2026-12-09T19:03:22.718Z",
+ "sig": "xwfptdNuTtXY9jNvsY/16fHWvt1MT/nY/qXgQWiLi6VDJPg4JgCYGTzVXu3FsBZ1kzXeFSdC6ZLWddIDrmnECg=="
+}

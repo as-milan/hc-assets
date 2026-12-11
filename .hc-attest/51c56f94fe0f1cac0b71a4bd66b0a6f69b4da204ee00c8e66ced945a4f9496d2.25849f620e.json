@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-01-v2-create-new-card_boxed.png",
+ "sha256": "51c56f94fe0f1cac0b71a4bd66b0a6f69b4da204ee00c8e66ced945a4f9496d2",
+ "shot": "sc-01-v2-create-new-card",
+ "shots": [
+  "sc-01-v2-create-new-card"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-09T19:17:36.630Z",
+  "shot": "sc-01-v2-create-new-card",
+  "file": "SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-01-v2-create-new-card_boxed.png",
+  "sha256": "51c56f94fe0f1cac0b71a4bd66b0a6f69b4da204ee00c8e66ced945a4f9496d2",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1209",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "ow0uCxa5dFStAgxkNF56pLeG9C6xybHtMAQ8yydmsV0shhgKOoKUD1qGkqlhnW9tA2QjLpmjKwQdOTceYg4ACg=="
+ },
+ "frozen": false,
+ "at": "2026-12-09T19:18:39.528Z",
+ "sig": "7E2GgW3/2xA95XFvePOQvNIeAPnWltYdLjhg48bbPJW4BjlJf+12ATxbok+hfFFunNI2ljSwRoSprqx7XTP7DA=="
+}

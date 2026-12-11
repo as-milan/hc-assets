@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-13-v3-finalized-board_boxed.png",
+ "sha256": "ad217fb41f87ee3476d6eb486e660a676ad1ec88df2c1f48e01c6909c163fa3f",
+ "shot": "sc-13-v3-finalized-board",
+ "shots": [
+  "sc-13-v3-finalized-board"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-09T21:44:49.082Z",
+  "shot": "sc-13-v3-finalized-board",
+  "file": "SM_Creating_and_Setting_Up_Review_Groups_ConfiguringScoreCards_sc-13-v3-finalized-board_boxed.png",
+  "sha256": "ad217fb41f87ee3476d6eb486e660a676ad1ec88df2c1f48e01c6909c163fa3f",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1209",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "T5IvEA/KxhkFxYNKSkWCpg5LT93GBWmsbll46pPGu16Ng3xhfj+jOHbf5mLYsl66l/osEN14SBH7x0DofTXVCQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-09T21:46:08.323Z",
+ "sig": "FhaRKJAleMf0kElTbRYsZcYhWyK6HHTiVS+f0aJL6nELrg3I2n0Dtauolc29bGE2X0rsX1L7O9cpSFRZmb7bCw=="
+}

@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_ApplicationManagement_ConfiguringApplicationQuestions_caq-01-nav-application-tab_boxed.png",
+ "sha256": "a25b85b8c053f06028088a5b53a108c6338c69c05e16862fa68c4e98e179a909",
+ "shot": "caq-01-nav-application-tab",
+ "shots": [
+  "caq-01-nav-application-tab"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-09T19:02:19.031Z",
+  "shot": "caq-01-nav-application-tab",
+  "file": "SM_ApplicationManagement_ConfiguringApplicationQuestions_caq-01-nav-application-tab_boxed.png",
+  "sha256": "a25b85b8c053f06028088a5b53a108c6338c69c05e16862fa68c4e98e179a909",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1209-lane",
+  "notes": "",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "QTuHIl23/vrgyd3UA7wDJ1iD6uu7W7Dspc65V511lDlKkWEoRvyUgRyIl8p6v/IJoiVl+HSLRvI/5zjMnLogCw=="
+ },
+ "frozen": false,
+ "at": "2026-12-09T19:03:21.988Z",
+ "sig": "L2/xDXTW+Ii+gMvZxemtrbmue+muaQzF3788me9IpP2rIr3wnGJ94nYADBjy7t6UWlarpSvKM9nvDYkSbpIWCQ=="
+}
