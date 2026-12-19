@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Funds_Funds_funds-05b-v4-fund-transaction-history_boxed.png",
+ "sha256": "52d1c4378f2059ff0587445389abb93f521479a9af8ee427043576e72e2a7696",
+ "shot": "funds-05b-v4-fund-transaction-history",
+ "shots": [
+  "funds-05b-v4-fund-transaction-history"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-18T11:57:58.328Z",
+  "shot": "funds-05b-v4-fund-transaction-history",
+  "file": "SM_Funds_Funds_funds-05b-v4-fund-transaction-history_boxed.png",
+  "sha256": "52d1c4378f2059ff0587445389abb93f521479a9af8ee427043576e72e2a7696",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc785-1218b solo SOLO-QA-1",
+  "notes": "SOLO-QA-1 batch out/_run785-1218",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "++Us+I2RkYHP+vm0LXHYA5pH3TaF2iASfIdZdhDCgdp/yxGirtA5ZmGpRgT+LAxyVkQsy8vLFF6hQjn1meRECA=="
+ },
+ "frozen": false,
+ "at": "2026-12-18T12:01:06.217Z",
+ "sig": "yqRFr+XC4+DOYt82Lv7jXVaez79tTrYvw5XZwK6LZQMF+bqZp41Y8VG2RuRtXcpRBeObw76g7TbwUZ53K4aHCw=="
+}

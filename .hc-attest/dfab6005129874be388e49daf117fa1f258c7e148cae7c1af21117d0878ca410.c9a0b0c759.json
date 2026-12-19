@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Funds_Funds_funds-03-v4-create-fund-form_boxed.png",
+ "sha256": "dfab6005129874be388e49daf117fa1f258c7e148cae7c1af21117d0878ca410",
+ "shot": "funds-03-v4-create-fund-form",
+ "shots": [
+  "funds-03-v4-create-fund-form"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-18T11:57:56.693Z",
+  "shot": "funds-03-v4-create-fund-form",
+  "file": "SM_Funds_Funds_funds-03-v4-create-fund-form_boxed.png",
+  "sha256": "dfab6005129874be388e49daf117fa1f258c7e148cae7c1af21117d0878ca410",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc785-1218b solo SOLO-QA-1",
+  "notes": "SOLO-QA-1 batch out/_run785-1218",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "fYLybA3DBXA45zuAowHnR5g6Za5BTaoHaZris1f5ogGZEqZrGp8Btsy4c7xOcKevkSUsR6dCiOHiX6ZWdGsvCA=="
+ },
+ "frozen": false,
+ "at": "2026-12-18T12:01:04.220Z",
+ "sig": "Sa2K8cVE3EAQUsBmowR1JQ1EBIE77f9HRGJFtJBBf4oi5YCWOvNgYO4cUdCaLQPtr3sASjgl3uhPIhiuS/kXAQ=="
+}
