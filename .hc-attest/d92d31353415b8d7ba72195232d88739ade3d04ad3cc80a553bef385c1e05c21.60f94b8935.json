@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Student_Experience_and_Navigating_Student_Records_StudentRecordAccountTab_sra-01-v2-profile-actions-menu_boxed.png",
+ "sha256": "d92d31353415b8d7ba72195232d88739ade3d04ad3cc80a553bef385c1e05c21",
+ "shot": "sra-01-v2-profile-actions-menu",
+ "shots": [
+  "sra-01-v2-profile-actions-menu"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-19T06:29:22.732Z",
+  "shot": "sra-01-v2-profile-actions-menu",
+  "file": "SM_Student_Experience_and_Navigating_Student_Records_StudentRecordAccountTab_sra-01-v2-profile-actions-menu_boxed.png",
+  "sha256": "d92d31353415b8d7ba72195232d88739ade3d04ad3cc80a553bef385c1e05c21",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1218-shots-sub",
+  "notes": "evidence key=0feade89a006 results=1993e10c9677 reviewer=solo-reviewer-agent a27935b804c0a60f7",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "BDWqPlO/AJd1AaLsnuVr+kGBXlT5Vw3wFenPj6X0Iz3vQVh34iDi+IPp8xBOlBBxpHFgyDb7BVDKNMjJYzEBCw=="
+ },
+ "frozen": false,
+ "at": "2026-12-19T06:30:02.127Z",
+ "sig": "J8hdd+FH7rmJajMVRK8P3xaBHg01xlCLKahnwtQCC1v4bdSok75LinUnYTBUaLYQFGaGd+noWDip1lMgnweIAw=="
+}
