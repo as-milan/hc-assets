@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Users_Getting_Started_CreatingUserAccount_cua-03-reset-password-link_boxed.png",
+ "sha256": "d92d31353415b8d7ba72195232d88739ade3d04ad3cc80a553bef385c1e05c21",
+ "shot": "cua-03-reset-password-link",
+ "shots": [
+  "cua-03-reset-password-link"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-19T05:35:56.993Z",
+  "shot": "cua-03-reset-password-link",
+  "file": "SM_Users_Getting_Started_CreatingUserAccount_cua-03-reset-password-link_boxed.png",
+  "sha256": "d92d31353415b8d7ba72195232d88739ade3d04ad3cc80a553bef385c1e05c21",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1218-shots-sub",
+  "notes": "evidence key=066b23a4a276 results=83812ac3d302 reviewer=solo-reviewer-agent a824fc7d784d9da10",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "fV7/TGiaBLRhYheVyHnnxSvWtHu/UfsSnooBpK1d/UbFEtXj+3PNeXH4AqSbTe1XQOc58N8foq9wiDjV8PxtBQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-19T05:37:42.172Z",
+ "sig": "RTKp9lLT4e6YU3hdbhIk+3DopC5cf52HsMXaJAdTWWtGhIh/6JpAawUDUAbETZhkA9MsXcj5Y1m2z6UNsPWDCg=="
+}

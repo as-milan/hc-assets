@@ -1,0 +1,34 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Users_Getting_Started_CreatingUserAccount_cua-02-create-user-form_boxed.png",
+ "sha256": "87b6fc2e2e8a98522fcb8e5b9f11a39482894cc25317f414cd38ffbacf61a208",
+ "shot": "cua-02-create-user-form",
+ "shots": [
+  "cua-02-create-user-form"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-19T05:35:56.138Z",
+  "shot": "cua-02-create-user-form",
+  "file": "SM_Users_Getting_Started_CreatingUserAccount_cua-02-create-user-form_boxed.png",
+  "sha256": "87b6fc2e2e8a98522fcb8e5b9f11a39482894cc25317f414cd38ffbacf61a208",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-1218-shots-sub",
+  "notes": "evidence key=066b23a4a276 results=83812ac3d302 reviewer=solo-reviewer-agent a824fc7d784d9da10",
+  "ruleSet": "spec-2026-10-30.1",
+  "sig": "4fA1ZDl7n13EG6xngDBwyU4sx/r82leYyJkG06x4RD4ZdnGywLMOfPIEQ/LjTom/JwGjKAOqfzXmgXnuJ4unCQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-19T05:37:37.648Z",
+ "sig": "YaOZ/fhQHQ6RwLUtLZJWbCNv1B5IiX6cyYpSPzXZwk848l0ZO1aCYuEQoYozj6jSSdEYWSFFirDI0DiUP95FBw=="
+}
