@@ -1,0 +1,40 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_Donor_Management_Fundraising_GivingRecords_gr-07-gift-side-panel_boxed.png",
+ "sha256": "e1a839616194f54b62e3feef3009c609d2e6c0fd66c96acc524b1f783f468a98",
+ "shot": "gr-07-gift-side-panel",
+ "shots": [
+  "gr-07-gift-side-panel"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-27T02:14:32.594Z",
+  "shot": "gr-07-gift-side-panel",
+  "file": "Donor_Management_Fundraising_GivingRecords_gr-07-gift-side-panel_boxed.png",
+  "sha256": "e1a839616194f54b62e3feef3009c609d2e6c0fd66c96acc524b1f783f468a98",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-thread",
+  "notes": "evidence key=c9686933f42c panel=panel reviewer=6-role panel (4 roles + chair)",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "ab0aeaba-d1bf-464c-913e-4bdd3b58644b"
+  ],
+  "producerRuns": [
+   "capture-run-cap-20261227T020219-8d06fd"
+  ],
+  "sig": "NDR0PhmsxnB0y5ZJkZfJx6KioMgzn9j0F5ZUnKw5o6tg+uL2AqrjBMsaQLWQZVJ3x7g640U64A1kmGGT1dvuDw=="
+ },
+ "frozen": false,
+ "at": "2026-12-27T02:48:24.371Z",
+ "sig": "YRoAKVAgRTAqoPpz3JFURMCoQVS8n2P+VbewK7ROf4hR7weE69af9zwz6+HPWzoBgXjZaeoaZw5ZSOUt7fj+Cg=="
+}

@@ -1,0 +1,41 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_Donor_Management_Emails_EmailSynchronizationWithDonorActivity_bcc-00-emails-settings-path_boxed.png",
+ "sha256": "89fd633826c9cfe2f9e1192e7abe681728c2a20f37accda5e6b578644914ea8a",
+ "shot": "bcc-00-emails-settings-path",
+ "shots": [
+  "bcc-00-emails-settings-path"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-26T13:48:39.182Z",
+  "shot": "bcc-00-emails-settings-path",
+  "file": "Donor_Management_Emails_EmailSynchronizationWithDonorActivity_bcc-00-emails-settings-path_boxed.png",
+  "sha256": "89fd633826c9cfe2f9e1192e7abe681728c2a20f37accda5e6b578644914ea8a",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "capture-run 20261226T134742-fdc586 (code; reviewer capture-run-qa-20261226T134742-fdc586)",
+  "notes": "SOLO-QA-1 batch=capture-run-20261226T134742-fdc586 audited=",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "capture-run-qa-20261226T134742-fdc586"
+  ],
+  "producerRuns": [
+   "8d3f2c8f-3084-4c5e-9abe-b55a8944bbf8",
+   "capture-run-cap-20261226T134742-fdc586"
+  ],
+  "sig": "3C9cUw0DYJsSW+kam6vZf+8YN+jBkf3jJAlFjueln89g18A+bspHsW1nWD7AG+CgJHM9LFdVKbWwED27ZUqYBQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-27T01:50:25.417Z",
+ "sig": "JrVRbcDXxIyIZH2oY2/ZIEhlP0oIggf94BhoKcH0ktt01Tm2GKFvBHyToykBinLBEIvbcGfbNPAFIEGivu28Aw=="
+}

@@ -1,0 +1,42 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Users_UserPermissionsRoles_up-02-v3-profile-controls-nav_boxed.png",
+ "sha256": "607b16e3687f70d06c07303e7f6ccf366bb0651f14953f96e6adb432e47365d4",
+ "shot": "up-02-v3-profile-controls-nav",
+ "shots": [
+  "up-02-v3-profile-controls-nav"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-26T22:41:27.889Z",
+  "shot": "up-02-v3-profile-controls-nav",
+  "file": "SM_Users_UserPermissionsRoles_up-02-v3-profile-controls-nav_boxed.png",
+  "sha256": "607b16e3687f70d06c07303e7f6ccf366bb0651f14953f96e6adb432e47365d4",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "HC thread 12-26",
+  "notes": "evidence key=ab268abadd8f results=bcc1aa6c5d58 reviewer=solo reviewer agent (re-review 12-26)",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "ab0aeaba-d1bf-464c-913e-4bdd3b58644b"
+  ],
+  "producerRuns": [
+   "8d3f2c8f-3084-4c5e-9abe-b55a8944bbf8",
+   "capture-run-cap-20261226T155812-6600e4",
+   "capture-run-cap-20261226T222622-89677a"
+  ],
+  "sig": "fTCdXJ472ktTeRZUCiXRgTvaUK4cOUxZOXoX9aa/ybnWmw7JjZL6flNOYB7mBx+IfrMnQSlkbjksxfoCunUnBA=="
+ },
+ "frozen": false,
+ "at": "2026-12-27T03:23:47.012Z",
+ "sig": "oPVTWlc6e9eZ8c8cme8s1ftdqXCHkUCo2VJ3Lcoe8zF5afN0b5Gg4a7BTKn+mF+xgZujOskgNaN7tRT/G7fsBw=="
+}

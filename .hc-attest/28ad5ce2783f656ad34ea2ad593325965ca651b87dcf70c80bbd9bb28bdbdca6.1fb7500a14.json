@@ -1,0 +1,41 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_Donor_Management_Emails_ComposingEmail_ce-06-insert-merge-tag-menu_boxed.png",
+ "sha256": "28ad5ce2783f656ad34ea2ad593325965ca651b87dcf70c80bbd9bb28bdbdca6",
+ "shot": "ce-06-insert-merge-tag-menu",
+ "shots": [
+  "ce-06-insert-merge-tag-menu"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-27T01:58:33.471Z",
+  "shot": "ce-06-insert-merge-tag-menu",
+  "file": "Donor_Management_Emails_ComposingEmail_ce-06-insert-merge-tag-menu_boxed.png",
+  "sha256": "28ad5ce2783f656ad34ea2ad593325965ca651b87dcf70c80bbd9bb28bdbdca6",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "hc-thread",
+  "notes": "evidence key=19d56660e39e panel=panel reviewer=6-role panel (4 roles + chair)",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "ab0aeaba-d1bf-464c-913e-4bdd3b58644b"
+  ],
+  "producerRuns": [
+   "capture-run-cap-20261227T014102-272924",
+   "capture-run-cap-20261227T014223-b98899"
+  ],
+  "sig": "kl1XFyoprTSM+swnHpN+s0MvyBQ5LzIHiL/5/mN1Qn65NPLpo9ETo7HRwjJhOIwvbcEaq3TiYxFqTs1Lsy7MBA=="
+ },
+ "frozen": false,
+ "at": "2026-12-27T02:48:23.319Z",
+ "sig": "Z/z5xscZq94qMpNcZiAHJuqdMhuOJCkQPeC65xUmADPCqDSoSwis8tOhkXoLrRKuLVhdRE+zhh4F9ysXePTyBg=="
+}
