@@ -1,0 +1,38 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Static_Reports_StaticReportScholarshipsAwardedReport_srsw-01-report-output.png",
+ "sha256": "2e9145fcb0d7c16b8375dd932e2654d63f4c3c662bf6d3007a445aaa9fe494c3",
+ "shot": "srsw-01-report-output",
+ "shots": [
+  "srsw-01-report-output"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-28T14:15:38.996Z",
+  "shot": "srsw-01-report-output",
+  "file": "SM_Static_Reports_StaticReportScholarshipsAwardedReport_srsw-01-report-output.png",
+  "sha256": "2e9145fcb0d7c16b8375dd932e2654d63f4c3c662bf6d3007a445aaa9fe494c3",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "support-ops-thread",
+  "notes": "evidence key=8a0b1216c281 results=d83dffa630fc reviewer=fresh opus reviewer (static reports)",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "dba0342e-84ab-418a-9bc2-d38c59ae4792"
+  ],
+  "producerRuns": [],
+  "sig": "3AJe2FZzR8DorKCC1YDFNzFWHclKnTCaa2DiFjJund+PzCdCXh6VV9B7zu3qsDEyPIIXuk1pc3kx39khMuGbAQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-28T14:19:49.766Z",
+ "sig": "LiZJ0hYImYofzGJW6CuaD6A8xCDTl77a4gypNtspy131GgHk6UTX5bvFbUXZqZGWHxx7adRUvCuHtD5FDaAKAA=="
+}
