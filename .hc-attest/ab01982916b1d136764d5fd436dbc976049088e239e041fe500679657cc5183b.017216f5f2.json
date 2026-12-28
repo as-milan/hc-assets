@@ -1,0 +1,38 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Static_Reports_StaticReportStudentAnswersReport_srsa-01-report-output.png",
+ "sha256": "ab01982916b1d136764d5fd436dbc976049088e239e041fe500679657cc5183b",
+ "shot": "srsa-01-report-output",
+ "shots": [
+  "srsa-01-report-output"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-28T14:24:55.204Z",
+  "shot": "srsa-01-report-output",
+  "file": "SM_Static_Reports_StaticReportStudentAnswersReport_srsa-01-report-output.png",
+  "sha256": "ab01982916b1d136764d5fd436dbc976049088e239e041fe500679657cc5183b",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "support-ops-thread",
+  "notes": "evidence key=8a0b1216c281 panel=panel3 reviewer=fresh opus panel (srsa-01)",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "dba0342e-84ab-418a-9bc2-d38c59ae4792"
+  ],
+  "producerRuns": [],
+  "sig": "72PVJ1spJJ2ThfAkMEgMQnnwu/LyIwpc47A1jIwPG+XJI8QOZP6MvpSGuYE3XqGSEHkVp+2yihOFqkio51R3Aw=="
+ },
+ "frozen": false,
+ "at": "2026-12-28T14:28:29.024Z",
+ "sig": "egUly4g38NytXveYLDQXurTcv2lUrzoFTSCg9HSVcrk+ybWMcmHKZJReBSwqIvl1ixYW7ysHW3j9ZqPPp5YpCg=="
+}

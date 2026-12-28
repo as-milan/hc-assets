@@ -1,0 +1,38 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Static_Reports_StaticReportExternalRequestStatus_sres-01-report-output.png",
+ "sha256": "4ab0a24d22ddb7b1c0601477a3fbca886832de47150bdc0b091ecc02938ef26c",
+ "shot": "sres-01-report-output",
+ "shots": [
+  "sres-01-report-output"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-28T14:21:54.428Z",
+  "shot": "sres-01-report-output",
+  "file": "SM_Static_Reports_StaticReportExternalRequestStatus_sres-01-report-output.png",
+  "sha256": "4ab0a24d22ddb7b1c0601477a3fbca886832de47150bdc0b091ecc02938ef26c",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "support-ops-thread",
+  "notes": "evidence key=307cc88d4c65 results=44262af77d1c reviewer=fresh opus reviewer (sres-01)",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "dba0342e-84ab-418a-9bc2-d38c59ae4792"
+  ],
+  "producerRuns": [],
+  "sig": "8AYZqLeK3TY2g1itVg0uxMNDr7Pn9mRSWQHONkYjkvRH1HRNmwHfJf0Hqt6e0CoDPBjgPZReaundUHMCkxKbAg=="
+ },
+ "frozen": false,
+ "at": "2026-12-28T14:28:18.854Z",
+ "sig": "Mh3n8czBJOk2VF+kIBwCVkMpaws17UW78NCQJRXmnDfSTVFQg1s/sd7IDAAECSpCfpPhwr9E8dUadlqNmTAIBg=="
+}

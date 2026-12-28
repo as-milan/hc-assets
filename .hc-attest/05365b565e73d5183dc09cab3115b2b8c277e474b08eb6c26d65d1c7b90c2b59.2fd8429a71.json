@@ -1,0 +1,38 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Static_Reports_StaticReportStudentAnswersReport_srsa-02-report-output.png",
+ "sha256": "05365b565e73d5183dc09cab3115b2b8c277e474b08eb6c26d65d1c7b90c2b59",
+ "shot": "srsa-02-report-output",
+ "shots": [
+  "srsa-02-report-output"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-27T05:41:29.208Z",
+  "shot": "srsa-02-report-output",
+  "file": "SM_Static_Reports_StaticReportStudentAnswersReport_srsa-02-report-output.png",
+  "sha256": "05365b565e73d5183dc09cab3115b2b8c277e474b08eb6c26d65d1c7b90c2b59",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "HC thread (Claude, HC//)",
+  "notes": "ILLUSTRATION: spreadsheet picture built from made-up records for article 15706719; not captured from the product and not a capture-run export. Source: Lanes/support-ops/results/hc-static-report-replacements-2026-12-27/srsa-02-student-answers-sections.png evidence key=4f8dcb034707 results=04335925ce57 reviewer=solo reviewer agent a09a8f40d980014bf",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "ab0aeaba-d1bf-464c-913e-4bdd3b58644b"
+  ],
+  "producerRuns": [],
+  "sig": "9gWi65tPLo4pOsvyOMctm3cnBH2/D58h0GocY/gpcf77a5LromeIequRU3Ih6ZxqIZDujL6T8GhA/P7WW2YADQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-28T14:28:39.427Z",
+ "sig": "RSLDYFLCLQ3mjPl1qZd8z6gx3rYsivjkT/R+84TTv19E3P20fc3ehTTjffCx+2LT3T+4mal03XpUyUOqKfpVAg=="
+}
