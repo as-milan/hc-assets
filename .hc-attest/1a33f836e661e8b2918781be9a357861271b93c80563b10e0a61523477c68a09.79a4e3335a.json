@@ -1,0 +1,41 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Award_Cycle_ConfiguringAwardCycles_r1a33f836_ac-02-v3-create-award-cycle-form_boxed.png",
+ "sha256": "1a33f836e661e8b2918781be9a357861271b93c80563b10e0a61523477c68a09",
+ "shot": "ac-02-v3-create-award-cycle-form",
+ "shots": [
+  "ac-02-v3-create-award-cycle-form"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-27T11:34:25.684Z",
+  "shot": "ac-02-v3-create-award-cycle-form",
+  "file": "SM_Award_Cycle_ConfiguringAwardCycles_ac-02-v3-create-award-cycle-form_boxed.png",
+  "sha256": "1a33f836e661e8b2918781be9a357861271b93c80563b10e0a61523477c68a09",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "support-ops-thread",
+  "notes": "evidence key=9b008b345848 results=e295c4f7f3c4 reviewer=so-solo-reviewer-a0bc53",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "dba0342e-84ab-418a-9bc2-d38c59ae4792"
+  ],
+  "producerRuns": [
+   "capture-run-cap-20261227T095715-38cfd2",
+   "capture-run-cap-20261227T111005-2d1269"
+  ],
+  "sig": "cvlTUy96Tx3f+JFWTBWMq2yKOvDGQE6et7J/wOVWqxTQxfmdu1ptLPCDUoHhpguBwArSKu84DAKTsHKvWRimAQ=="
+ },
+ "frozen": false,
+ "at": "2026-12-28T14:00:47.768Z",
+ "sig": "2XgPVlb6sADuZROz8EwIlef8V9CVrM2AvLHY6oW+nvGZw0NzQ8SHYNNS3fX6DAwDkbOAZNQrNzdYqsXqotSJBQ=="
+}
