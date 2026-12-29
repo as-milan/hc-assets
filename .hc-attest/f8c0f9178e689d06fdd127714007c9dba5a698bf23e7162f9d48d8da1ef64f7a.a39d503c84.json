@@ -1,0 +1,40 @@
+{
+ "v": 3,
+ "kind": "stage",
+ "file": "staging/PROD_SM_Templates_and_Configuration_DefaultAwardAndDenialTemplates_dat-01-v2-templates-list_boxed.png",
+ "sha256": "f8c0f9178e689d06fdd127714007c9dba5a698bf23e7162f9d48d8da1ef64f7a",
+ "shot": "dat-01-v2-templates-list",
+ "shots": [
+  "dat-01-v2-templates-list"
+ ],
+ "sharedAs": null,
+ "pass": {
+  "at": "2026-12-27T07:01:49.797Z",
+  "shot": "dat-01-v2-templates-list",
+  "file": "SM_Templates_and_Configuration_DefaultAwardAndDenialTemplates_dat-01-v2-templates-list_boxed.png",
+  "sha256": "f8c0f9178e689d06fdd127714007c9dba5a698bf23e7162f9d48d8da1ef64f7a",
+  "overall": "PASS",
+  "reviewers": {
+   "gatekeeper": "PASS",
+   "edge-inspector": "PASS",
+   "annotation-auditor": "PASS",
+   "consistency-auditor": "PASS",
+   "subject-state-verifier": "PASS",
+   "chair": "PASS"
+  },
+  "canaryCaught": true,
+  "registrar": "HC thread (Claude, HC//)",
+  "notes": "evidence key=1fe0bff982a8 results=bc2efbdbb0e2 reviewer=HC solo reviewer agent (round 12)",
+  "ruleSet": "spec-2026-10-30.1",
+  "reviewerRuns": [
+   "ab0aeaba-d1bf-464c-913e-4bdd3b58644b"
+  ],
+  "producerRuns": [
+   "capture-run-cap-20261227T060409-5514a5"
+  ],
+  "sig": "nBLGKKaEBnfXqGk2Wdw8ONodMwLnSbVxXPl3Z8BYAkFIwzLAobOsmZ5sW/KXs1pxWmlTK4t6Z1WVReMarnngAg=="
+ },
+ "frozen": false,
+ "at": "2026-12-28T06:13:16.654Z",
+ "sig": "atVbbyO8kdI/U8TwINRFqxoYSy8ZUfH7ilF/3j1uvefy/QUHZ6VupMbUJH8myOZaxRZCIsEAKFiPvLkCDJWdBA=="
+}
